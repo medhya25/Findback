@@ -64,4 +64,16 @@ Prinjal Singh
 Chhavi Jain
 Riya Bhalla
 
+
 Computational Thinking and Programming (2026CSAE100)
+
+
+![Screenshot 1](Screenshot%202026-11-30%20134817.png)
+
+![Screenshot 2](Screenshot%202026-11-30%20135113.png)
+
+
+![Screenshot 3](Screenshot%202026-11-30%20220327.png)
+
+
+![Screenshot 4](Screenshot%202026-11-30%20222236.png)
