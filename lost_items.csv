@@ -1,0 +1,12 @@
+id,name,category,colour,description,location,date,status
+L001,wallet,Wallet,black,black leather wallet with cards,Library,2026-11-10,Recovered
+L002,id card,ID Card,white,student id card with blue lanyard,Canteen,2026-11-12,Open
+L003,earphones,Electronics,white,white wireless earbuds in case,Lecture Hall,2026-11-14,Open
+L004,water bottle,Other,blue,blue steel water bottle,Sports Complex,2026-11-15,Open
+L005,keys,Keys,silver,bike key with red keychain,Parking,2026-11-17,Recovered
+L006,notebook,Books,black,black notebook with physics notes,Library,2026-11-18,Open
+L007,charger,Electronics,black,black laptop charger,Hostel,2026-11-20,Open
+L008,backpack,Bag,grey,grey backpack with laptop,Lecture Hall,2026-11-22,Open
+L009,wallet,Wallet,brown,brown wallet with some cash,Canteen,2026-11-24,Open
+L010,umbrella,Other,black,black folding umbrella,Library,2026-11-25,Open
+L011,Bag,Bag,black,long,Hostel,2026-11-30,Open

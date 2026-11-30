@@ -1,0 +1,10 @@
+id,name,category,colour,description,location,date,status
+F001,wallet,Wallet,black,leather wallet,Library,2026-11-11,Recovered
+F002,earbuds,Electronics,white,wireless earbuds case,Lecture Hall,2026-11-15,Open
+F003,id card,ID Card,white,student card blue lanyard,Canteen,2026-11-13,Open
+F004,keys,Keys,silver,bike key red keychain,Parking,2026-11-18,Recovered
+F005,water bottle,Other,green,green plastic bottle,Sports Complex,2026-11-16,Open
+F006,wallet,Wallet,brown,brown leather wallet,Library,2026-11-26,Open
+F007,notebook,Books,blue,blue notebook,Library,2026-11-19,Open
+F008,laptop charger,Electronics,black,black charger with cable,Hostel,2026-11-21,Open
+F009,umbrella,Other,black,black umbrella,Library,2026-11-26,Open
